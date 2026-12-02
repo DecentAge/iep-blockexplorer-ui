@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+### Changed
+- CSP allows Cloudflare Web Analytics (`static.cloudflareinsights.com`, `cloudflareinsights.com`).
+
 ## [0.4.5] - 2026-11-22
 ### Added
 - Added a Content-Security-Policy and a statistics counting script.
